@@ -1,6 +1,8 @@
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
+#include <unistd.h>
+
 typedef struct s_stack
 {
     int value;
@@ -27,12 +29,11 @@ void	assign_index(t_stack *stack_a);
 void	sort_adaptive(t_stack **a, t_stack **b, t_bench *bench);
 
 
-void	pa(t_stack **a, t_stack **b, t_bench *bench);
-void	pb(t_stack **a, t_stack **b, t_bench *bench);
-void	ra(t_stack **a, t_bench *bench);
-void	rra(t_stack **a, t_bench *bench);
-void	rb(t_stack **b, t_bench *bench);
-void	rrb(t_stack **b, t_bench *bench);
+void	pa(t_stack **stack_a, t_stack **stack_b, t_bench *bench);
+void	pb(t_stack **stack_a, t_stack **stack_b, t_bench *bench);
+void	ra(t_stack **stack_a, t_bench *bench);
+void	rra(t_stack **stack_a, t_bench *bench);
+void	rb(t_stack **stack_b, t_bench *bench);
 
 
 #endif
