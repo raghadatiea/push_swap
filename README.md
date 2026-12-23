@@ -94,7 +94,7 @@ Adaptive	Depends on regime	O(n)
 -Selection sort: https://en.wikipedia.org/wiki/Selection_sort
 -Big O notation: https://en.wikipedia.org/wiki/Big_O_notation
 
-### Use of AI
+**AI Usage**
 
 We used an AI assistant (Claude) during this project, for the following tasks:
 
