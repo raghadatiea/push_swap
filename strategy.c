@@ -42,16 +42,5 @@ static void	sort_by_mode(t_stack **a, t_stack **b, t_bench *bench,
 
 void	run_sort(t_stack **a, t_stack **b, t_bench *bench, t_opts *opts)
 {
-	if (opts->mode == MODE_ADAPTIVE && stack_size(*a) == 3)
-	{
-		set_info(bench, "Three", "O(1)");
-		sort_three(a, bench);
-	}
-	else if (opts->mode == MODE_ADAPTIVE && stack_size(*a) == 5)
-	{
-		set_info(bench, "Five", "O(1)");
-		sort_five(a, b, bench);
-	}
-	else
-		sort_by_mode(a, b, bench, opts);
+	sort_by_mode(a, b, bench, opts);
 }
